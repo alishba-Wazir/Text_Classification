@@ -1,0 +1,93 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Byte-compiled / optimized / DLL files
+*.so
+*.dylib
+
+# -----------------------------
+# Environment / IDE
+# -----------------------------
+# VS Code settings
+.vscode/
+
+# PyCharm
+.idea/
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+.ENV/
+
+# -----------------------------
+# Data
+# -----------------------------
+# Datasets (raw or processed)
+data/
+*.csv
+*.tsv
+*.xlsx
+*.json
+
+# Keep only scripts, not local datasets
+!data/*.gitkeep
+
+# -----------------------------
+# ML / Deep Learning
+# -----------------------------
+# Saved models & checkpoints
+*.pt
+*.pth
+*.bin
+*.h5
+*.ckpt
+
+# TensorBoard logs
+runs/
+logs/
+tb_logs/
+
+# Hugging Face cache
+transformers_cache/
+huggingface/
+
+# -----------------------------
+# Jupyter Notebooks
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# OS / System
+# -----------------------------
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# -----------------------------
+# Misc
+# -----------------------------
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.log
+
+# Submission / predictions (optional)
+submission_*.csv
+predictions_with_probs.csv
